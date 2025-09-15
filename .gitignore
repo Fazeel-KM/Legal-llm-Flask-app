@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Flask / instance data
+instance/
+
+# Cache
+.cache/
+
+# Model artifacts / large files (adjust as needed)
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+mistral_legal_lora/
+mistral_legal_lora.zip
+
+# Data files (adjust as needed)
+*.parquet
+*.arrow
+*.csv
+*.tsv
+*.jsonl
+
+# Node (if any frontend build later)
+node_modules/
