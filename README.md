@@ -14,7 +14,7 @@ llm_app/
 ├─ app.py                 # Frontend Flask app (UI + calls remote LLM API)
 ├─ withrag.py             # Backend LLM logic (run on Colab with GPU, expose as API)
 ├─ combined_acts_rules_final.json  # Knowledge
-├─ mistral_legal_lora.zip # Fine-tuned LoRA 
+├─ mistral_legal_lora.zip # Fine-tuned LoRA (can be found in https://drive.google.com/file/d/1AnpJxTh4BOX5HtOPikK3k_1cTzdCA5d7/view?usp=sharing)
 ├─ requirements.txt       # Python deps
 ├─ templates/
 │  └─ index.html          # Main page template
